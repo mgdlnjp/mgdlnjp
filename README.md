@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/mgdlnjp">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=F2B630&center=true&vCenter=true&width=640&lines=Je+fais+parler+GPT%2C+Claude+et+Mistral+%E2%86%92+des+outils+qui+servent;Apps+mobiles%2C+micro-SaaS+et+sites+rapides;Data+Science+(RNCP+6%2C+Jedha+2026);20+ans+de+relation+client+%2B+du+code+%3D+des+produits+utiles" alt="Je fais parler GPT, Claude et Mistral pour en faire des outils qui servent"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=F2B630&center=true&vCenter=true&width=520&height=40&lines=Prompt+Engineer+%C2%B7+Dev+IA+%26+Web;GPT%2C+Claude%2C+Mistral+%E2%86%92+outils+utiles;Apps+mobiles%2C+micro-SaaS%2C+sites;Data+Science+%C2%B7+RNCP+6+%C2%B7+Jedha;Relation+client+%2B+code+%3D+produits" alt="Prompt Engineer, développeur IA et web"/>
 </a>
 
 <p>
@@ -142,6 +142,6 @@ Les meilleurs dépôts GitHub par sujet et par langage, classés par étoiles et
 
 **Un projet IA, une app ou un outil à construire ?** Écris-moi sur [LinkedIn](https://linkedin.com/in/magdeleinejp) ou passe par [mgdlnjp.com](https://www.mgdlnjp.com).
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:d23a2c,100:1b3a6b&section=footer" width="100%" alt=""/>
+<img src="assets/waves.svg" width="100%" alt=""/>
 
 </div>
