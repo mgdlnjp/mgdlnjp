@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:1b3a6b,100:d23a2c&text=mgdlnjp&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Prompt%20Engineer%20%C2%B7%20D%C3%A9veloppeur%20IA%20%26%20Web&descSize=18&descAlignY=58&animation=fadeIn" alt="mgdlnjp, Prompt Engineer et développeur IA et web" width="100%"/>
-
 <a href="https://github.com/mgdlnjp">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=F2B630&center=true&vCenter=true&width=640&lines=Je+fais+parler+GPT%2C+Claude+et+Mistral+%E2%86%92+des+outils+qui+servent;Apps+mobiles%2C+micro-SaaS+et+sites+rapides;Data+Science+(RNCP+6%2C+Jedha+2026);20+ans+de+relation+client+%2B+du+code+%3D+des+produits+utiles" alt="Je fais parler GPT, Claude et Mistral pour en faire des outils qui servent"/>
 </a>
@@ -11,20 +9,15 @@
   <a href="https://linkedin.com/in/magdeleinejp"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://youtube.com/channel/UCFsZkxpZBiez_TtwSssqT6g"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
   <a href="https://twitter.com/mgdlnjp"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="https://twitch.tv/mgdlnjp"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch"/></a>
+  <a href="https://instagram.com/mgdlnjp"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://facebook.com/profile.php?id=100085974982244"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+  <a href="https://discord.gg/mgdlnjp#9288"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
+  <a href="https://pinterest.com/15897010/mgdlnjp"><img src="https://img.shields.io/badge/Pinterest-E60023?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest"/></a>
+  <a href="https://stackoverflow.com/users/15897010/mgdlnjp"><img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
 </p>
 
 </div>
-
----
-
-### 👋 En deux mots
-
-Prompt Engineer formé à l'IA générative chez **Jedha** et certifié **Concepteur Développeur en Science des Données (RNCP 6, 2026)**. Je conçois des prompts et des outils sur plusieurs modèles (GPT-4, Claude, Mistral, LLaMA), puis je les transforme en vrais produits : apps mobiles, micro-SaaS, sites statiques ultra-légers.
-
-- 🧠 **Prompt engineering** : Chain-of-Thought, Zero-Shot, Few-Shot, évaluation de modèles, fine-tuning
-- 🤖 **Développement assisté par IA** : je livre vite, en équipe avec des agents de code (Claude Code)
-- 🎯 **20 ans de relation client** : je pars toujours du besoin de la personne en face
-- 🌱 En ce moment : un studio de micro-sites et des apps mobiles 100 % locales
 
 ---
 
@@ -134,16 +127,6 @@ Les meilleurs dépôts GitHub par sujet et par langage, classés par étoiles et
 <p>
   <img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,html,css,tailwind,swift,kotlin,docker,mongodb,mysql,git,figma,ps,ai&perline=17" alt="Python, TypeScript, JavaScript, React, Node.js, HTML, CSS, Tailwind, Swift, Kotlin, Docker, MongoDB, MySQL, Git, Figma, Photoshop, Illustrator"/>
 </p>
-
----
-
-### 🎓 Formation
-
-| Année | Diplôme | École |
-|---|---|---|
-| 2026 | Concepteur Développeur en Science des Données (RNCP 6) | Jedha |
-| 2025 | Prompt Engineer : IA générative, optimisation des LLM | Jedha |
-| 2022 | Développeur Web (RNCP 5) | OpenClassrooms |
 
 ---
 
